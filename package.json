@@ -80,7 +80,7 @@
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-promise": "^7.3.0",
-    "eslint-plugin-unicorn": "^80",
+    "eslint-plugin-unicorn": "^81",
     "globals": "^17.15.0",
     "knip": "^6.51.1",
     "prettier": "^3.10.2",
